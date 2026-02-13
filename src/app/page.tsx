@@ -16,7 +16,7 @@ export default function Home() {
       
       <main className="flex-grow">
         {/* Hero Section */}
-        <section className="relative h-[80vh] flex items-center justify-center overflow-hidden border-b border-white/5">
+        <section className="relative h-[80vh] flex items-center justify-center overflow-hidden border-b border-border/40">
           <div className="absolute inset-0 z-0 opacity-40 grayscale group-hover:grayscale-0 transition-all duration-700">
             {heroImage?.imageUrl ? (
               <Image
@@ -49,7 +49,7 @@ export default function Home() {
                 </button>
               </Link>
               <Link href="/admin">
-                <button className="px-8 py-3 glass-morphism rounded-full font-medium hover:bg-white/10 transition-all">
+                <button className="px-8 py-3 glass-morphism rounded-full font-medium hover:bg-accent/10 transition-all">
                   Access Creator Portal
                 </button>
               </Link>
@@ -72,7 +72,7 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {MOCK_NOTES.map((note) => (
               <Link href={`/notes/${note.id}`} key={note.id}>
-                <Card className="h-full bg-card hover:border-accent/40 transition-all duration-300 group overflow-hidden border-white/5">
+                <Card className="h-full bg-card hover:border-accent/40 transition-all duration-300 group overflow-hidden border-border/40">
                   <div className="h-48 relative overflow-hidden">
                     <Image 
                       src={`https://picsum.photos/seed/${note.id}/800/600`}
@@ -81,7 +81,7 @@ export default function Home() {
                       className="object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                     <div className="absolute top-4 left-4">
-                      <Badge variant="secondary" className="glass-morphism border-none text-white capitalize">
+                      <Badge variant="secondary" className="glass-morphism border-none backdrop-blur-md capitalize">
                         {note.type}
                       </Badge>
                     </div>
@@ -101,7 +101,7 @@ export default function Home() {
                       {note.excerpt}
                     </p>
                   </CardContent>
-                  <CardFooter className="text-xs text-muted-foreground border-t border-white/5 pt-4">
+                  <CardFooter className="text-xs text-muted-foreground border-t border-border/40 pt-4">
                     {note.createdAt} — 5 min read
                   </CardFooter>
                 </Card>
@@ -111,7 +111,7 @@ export default function Home() {
         </section>
       </main>
 
-      <footer className="bg-card border-t border-white/5 py-12 mt-24">
+      <footer className="bg-card border-t border-border/40 py-12 mt-24">
         <div className="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-8">
           <div className="flex flex-col items-center md:items-start">
             <span className="font-headline font-bold text-2xl tracking-tighter">NEXUS COGITANS</span>

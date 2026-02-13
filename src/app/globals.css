@@ -62,7 +62,11 @@
 }
 
 .glass-morphism {
-  @apply bg-opacity-20 bg-background backdrop-blur-lg border border-white/10;
+  @apply bg-background/50 backdrop-blur-lg border border-border/50 shadow-sm;
+}
+
+.dark .glass-morphism {
+  @apply bg-background/20 border-white/10;
 }
 
 .text-gradient {
