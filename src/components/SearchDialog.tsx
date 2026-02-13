@@ -1,4 +1,4 @@
-"use client";
+"use client"
 
 import { useState, useMemo } from "react";
 import {
@@ -34,13 +34,12 @@ export function SearchDialog({ isOpen, onOpenChange }: SearchDialogProps) {
   return (
     <Dialog open={isOpen} onOpenChange={onOpenChange}>
       <DialogContent className="sm:max-w-[600px] p-0 gap-0 overflow-hidden border-border/40 bg-background/95 backdrop-blur-xl outline-none">
-        {/* Arama Başlığı - Tam Hizalı ve Sabit Yükseklik */}
         <div className="flex items-center px-6 h-16 border-b border-border/40 gap-3">
           <DialogTitle className="sr-only">Arşivde Ara</DialogTitle>
           <Search className="h-5 w-5 text-accent shrink-0" />
           <input
             placeholder="Kavram veya başlık yazın..."
-            className="flex-1 bg-transparent border-none outline-none text-lg h-full placeholder:text-muted-foreground/30 pr-8"
+            className="flex-1 bg-transparent border-none outline-none text-lg h-full placeholder:text-muted-foreground/30 pr-12"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             autoFocus
