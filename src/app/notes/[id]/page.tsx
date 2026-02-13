@@ -7,11 +7,24 @@ import { Calendar, Clock, Share2, ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 
-export default function NoteViewPage({ params }: { params: { id: string } }) {
-  const note = MOCK_NOTES.find(n => n.id === params.id);
+export default async function NoteViewPage({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params;
+  const note = MOCK_NOTES.find(n => n.id === id);
 
   if (!note) {
-    return <div className="min-h-screen flex items-center justify-center">Thought not found in this reality.</div>;
+    return (
+      <div className="min-h-screen bg-background flex flex-col">
+        <Navigation />
+        <div className="flex-1 flex items-center justify-center">
+          <div className="text-center space-y-4">
+            <h2 className="text-2xl font-headline font-bold">Thought not found in this reality.</h2>
+            <Link href="/">
+              <button className="text-accent hover:underline">Return to the Nexus</button>
+            </Link>
+          </div>
+        </div>
+      </div>
+    );
   }
 
   return (
