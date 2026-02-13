@@ -14,8 +14,8 @@ const PhilosophicalConceptExpanderInputSchema = z.object({
   concept: z
     .string()
     .describe(
-      'A nascent philosophical concept or keywords to expand upon. Example: "consciousness as an emergent property", "free will vs determinism", "the ethics of AI"
-    '),
+      'A nascent philosophical concept or keywords to expand upon. Example: "consciousness as an emergent property", "free will vs determinism", "the ethics of AI"'
+    ),
 });
 export type PhilosophicalConceptExpanderInput = z.infer<
   typeof PhilosophicalConceptExpanderInputSchema
