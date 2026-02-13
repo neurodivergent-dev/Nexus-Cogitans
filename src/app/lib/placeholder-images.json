@@ -1,0 +1,29 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-abstract",
+      "description": "Abstract neural network or cosmic consciousness",
+      "imageUrl": "https://picsum.photos/seed/cogitans-hero/1920/1080",
+      "imageHint": "neural network cosmic"
+    },
+    {
+      "id": "ai-consciousness",
+      "description": "Futuristic AI representation",
+      "imageUrl": "https://picsum.photos/seed/ai-mind/800/600",
+      "imageHint": "artificial intelligence mind"
+    },
+    {
+      "id": "existentialism",
+      "description": "Deep space or contemplative figure",
+      "imageUrl": "https://picsum.photos/seed/existential/800/600",
+      "imageHint": "space contemplation"
+    },
+    {
+      "id": "philosophy-statue",
+      "description": "Classical philosopher statue with modern lighting",
+      "imageUrl": "https://picsum.photos/seed/philosophy/800/600",
+      "imageHint": "philosophy statue"
+    }
+  ]
+}
