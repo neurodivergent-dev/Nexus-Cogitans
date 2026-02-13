@@ -35,13 +35,14 @@ export function SearchDialog({ isOpen, onOpenChange }: SearchDialogProps) {
 
   return (
     <Dialog open={isOpen} onOpenChange={onOpenChange}>
-      <DialogContent className="sm:max-w-[600px] p-0 gap-0 overflow-hidden border-white/5 bg-background/95 backdrop-blur-xl">
-        <DialogHeader className="p-4 border-b border-white/5">
+      <DialogContent className="sm:max-w-[600px] p-0 gap-0 overflow-hidden border-border/40 bg-background/95 backdrop-blur-xl">
+        <DialogHeader className="p-4 border-b border-border/40">
+          <DialogTitle className="sr-only">Dijital Arşivde Ara</DialogTitle>
           <div className="flex items-center gap-3 px-2">
             <Search className="h-5 w-5 text-accent" />
             <Input
               placeholder="Arşivde ara... (Deneme, kavram veya etiket)"
-              className="border-none bg-transparent focus-visible:ring-0 text-lg p-0 h-auto"
+              className="border-none bg-transparent focus-visible:ring-0 text-lg p-0 h-auto placeholder:text-muted-foreground/50"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               autoFocus
@@ -65,9 +66,9 @@ export function SearchDialog({ isOpen, onOpenChange }: SearchDialogProps) {
                     key={result.id}
                     href={`/notes/${result.id}`}
                     onClick={() => onOpenChange(false)}
-                    className="flex items-center gap-4 p-3 rounded-lg hover:bg-white/5 transition-colors group"
+                    className="flex items-center gap-4 p-3 rounded-lg hover:bg-accent/5 transition-colors group"
                   >
-                    <div className="p-2 rounded bg-primary/20 text-accent">
+                    <div className="p-2 rounded bg-accent/10 text-accent">
                       {result.type === 'essay' && <FileText className="h-4 w-4" />}
                       {result.type === 'poem' && <Feather className="h-4 w-4" />}
                       {result.type === 'note' && <StickyNote className="h-4 w-4" />}
@@ -77,7 +78,7 @@ export function SearchDialog({ isOpen, onOpenChange }: SearchDialogProps) {
                         <h4 className="font-medium text-sm truncate group-hover:text-accent transition-colors">
                           {result.title}
                         </h4>
-                        <Badge variant="outline" className="text-[9px] uppercase h-4 px-1 opacity-50">
+                        <Badge variant="outline" className="text-[9px] uppercase h-4 px-1 opacity-70">
                           {result.type}
                         </Badge>
                       </div>
@@ -96,7 +97,7 @@ export function SearchDialog({ isOpen, onOpenChange }: SearchDialogProps) {
             </div>
           )}
         </ScrollArea>
-        <div className="p-3 border-t border-white/5 bg-white/5 text-[10px] text-muted-foreground flex justify-between px-6">
+        <div className="p-3 border-t border-border/40 bg-muted/30 text-[10px] text-muted-foreground flex justify-between px-6">
           <span>Nexus Cogitans Digital Archive</span>
           <span>ESC ile kapat</span>
         </div>
