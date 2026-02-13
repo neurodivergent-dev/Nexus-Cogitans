@@ -18,7 +18,7 @@ export default function Home() {
         {/* Hero Section */}
         <section className="relative h-[80vh] flex items-center justify-center overflow-hidden border-b border-white/5">
           <div className="absolute inset-0 z-0 opacity-40 grayscale group-hover:grayscale-0 transition-all duration-700">
-            {heroImage?.imageUrl && (
+            {heroImage?.imageUrl ? (
               <Image
                 src={heroImage.imageUrl}
                 alt="Nexus Hero"
@@ -27,7 +27,7 @@ export default function Home() {
                 priority
                 data-ai-hint={heroImage.imageHint}
               />
-            )}
+            ) : null}
             <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
           </div>
           
