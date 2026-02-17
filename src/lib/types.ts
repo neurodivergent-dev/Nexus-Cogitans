@@ -12,3 +12,5 @@ export interface Note {
   updatedAt: string;
   excerpt: string;
 }
+
+// git

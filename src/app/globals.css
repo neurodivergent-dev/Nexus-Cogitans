@@ -72,3 +72,4 @@
 .text-gradient {
   @apply bg-clip-text text-transparent bg-gradient-to-r from-accent to-primary;
 }
+// git

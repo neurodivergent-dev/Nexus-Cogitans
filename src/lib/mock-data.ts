@@ -36,3 +36,5 @@ export const MOCK_NOTES: Note[] = [
     updatedAt: '2024-03-15'
   }
 ];
+
+// git
